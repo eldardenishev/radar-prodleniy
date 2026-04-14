@@ -1,0 +1,12 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "SAFIA",
+      "contract_amount": 110000000,
+      "end_date": "2026-04-30",
+      "created_at": "2026-04-14T08:22:37.909Z"
+    }
+  ],
+  "nextId": 2
+}
